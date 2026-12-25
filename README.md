@@ -13,6 +13,8 @@ Contact: contact@xsi-ai.com
 
 Public GitHub Actions for the paid Apify Actors: https://apify.com/xsi. The buyer uses their own Apify token and pays on Apify.
 
+Public catalog of the 22 paid Apify Actors and their GitHub Actions: https://github.com/xsi-hq/paid-apify-catalog
+
 - [pdf-to-markdown-action](https://github.com/xsi-hq/pdf-to-markdown-action)
 - [sitemap-url-extractor-action](https://github.com/xsi-hq/sitemap-url-extractor-action)
 - [ats-jobs-api-action](https://github.com/xsi-hq/ats-jobs-api-action)
